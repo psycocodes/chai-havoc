@@ -23,7 +23,8 @@ folder_colors={
 "res://scripts/": "teal",
 "res://sfx/": "yellow",
 "res://sprites/": "orange",
-"res://sprites/player/": "green"
+"res://sprites/player/": "green",
+"res://visuals/": "pink"
 }
 
 [input]
